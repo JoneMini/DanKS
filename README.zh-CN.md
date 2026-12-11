@@ -117,7 +117,7 @@ Service 的 V1、V2 指**网页平台版本**，与 AI 网络代数独立。两�
 
 **从完整牌局中研究决策，而不只是孤立的一手牌。**
 
-CardKS 维护的公开 [KSCB 掼蛋数据集](https://github.com/Calix-L/CardKS/blob/main/KSCB/data/guandan_matches.jsonl.gz)包含 **899 场完整升级赛、10,218 个小局、840,194 个决策点**。每个小局保留按顺序排列的事件，便于研究人类决策、队友配合与手牌结构的变化。
+CardKS 维护的公开 [KSCB 掼蛋数据集](https://github.com/Calix-L/CardKS/blob/main/KSCB/data/guandan_matches.jsonl.gz)包含 **1,305 场完整升级赛、14,823 个小局、1,217,604 个决策点**。每个小局保留按顺序排列的事件，便于研究人类决策、队友配合与手牌结构的变化。
 
 [查看数据入口 →](datasets/README.zh-CN.md) · [原始格式说明 →](https://github.com/Calix-L/CardKS/blob/main/KSCB/README.zh-CN.md)
 

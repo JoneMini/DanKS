@@ -6,7 +6,7 @@ Human GuanDan match records from [CardKS / KSCB](https://github.com/Calix-L/Card
 
 | Complete promotion matches | Rounds | Decision points |
 | ---: | ---: | ---: |
-| 899 | 10,218 | 840,194 |
+| 1,305 | 14,823 | 1,217,604 |
 
 ## Get the data
 

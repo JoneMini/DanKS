@@ -111,7 +111,7 @@ def test_guandan_dataset_entry_links_to_public_source() -> None:
         content = entry.read_text()
         assert source + "/blob/main/KSCB/data/" + filename in content
         assert "https://raw.githubusercontent.com/Calix-L/CardKS/main/KSCB/data/" + filename in content
-        assert "899" in content and "10,218" in content and "840,194" in content
+        assert "1,305" in content and "14,823" in content and "1,217,604" in content
         assert "datasets/" + data_doc in (ROOT / root_doc).read_text()
         assert "doudizhu" not in content.lower()
     ignored_data = subprocess.run(

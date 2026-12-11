@@ -117,7 +117,7 @@ The service versions describe the **web platform**, independently of the AI gene
 
 **Study complete matches, not just isolated moves.**
 
-The public [KSCB GuanDan dataset](https://github.com/Calix-L/CardKS/blob/main/KSCB/data/guandan_matches.jsonl.gz), maintained in CardKS, contains **899 complete promotion matches**, **10,218 rounds**, and **840,194 decision points**. Ordered round events make it useful for studying human decisions, partnership play, and hand structure over time.
+The public [KSCB GuanDan dataset](https://github.com/Calix-L/CardKS/blob/main/KSCB/data/guandan_matches.jsonl.gz), maintained in CardKS, contains **1,305 complete promotion matches**, **14,823 rounds**, and **1,217,604 decision points**. Ordered round events make it useful for studying human decisions, partnership play, and hand structure over time.
 
 [Explore the data →](datasets/README.md) · [Source format →](https://github.com/Calix-L/CardKS/blob/main/KSCB/README.md)
 
